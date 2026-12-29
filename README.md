@@ -20,7 +20,7 @@
 
 [Store](https://essyra-home.vercel.app/) · [Design Studio](https://essyra-home.vercel.app/studio) · [Setup](docs/guides/SETUP.md) · [Architecture](docs/guides/DESIGN-AGENT.md)
 
-*Created by Umamah Ibreeq · Founder & CEO*
+*Founder & CEO: Umamah Ibreeq · Co-founder: Afifa Faisal*
 
 </div>
 
